@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#10131f">
+    <title>sarmila | Weather Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="app.js" defer></script>
+</head>
+
+<body>
+
+    <header class="sarmila-header">
+
+        <div class="sarmila-container sarmila-brand">
+
+            <span class="sarmila-brand-icon" aria-hidden="true">
+                ☀︎
+            </span>
+
+            <span>
+                Weather<span class="sarmila-accent">.</span>
+            </span>
+
+        </div>
+
+    </header>
+
+    <main id="sarmila-main"
+          class="sarmila-container sarmila-main">
+
+        <section class="sarmila-search-section"
+                 aria-labelledby="sarmila-title">
+
+            <h1 id="sarmila-title">Weather dashboard.</h1>
+
+            <p class="sarmila-description">
+                Current conditions and a five-day forecast for your city.
+            </p>
+
+            <form id="sarmila-form"
+                  class="sarmila-form"
+                  novalidate>
+
+                <label for="sarmila-city"
+                       class="sarmila-label">
+                    Search city
+                </label>
+
+                <div class="sarmila-search-row">
+
+                    <input id="sarmila-city"
+                           class="sarmila-input"
+                           type="search"
+                           maxlength="80"
+                           placeholder="e.g. Kolkata or Paris, France"
+                           autocomplete="off"
+                           aria-describedby="sarmila-input-hint">
+
+                    <button id="sarmila-search"
+                            class="sarmila-search-button"
+                            type="submit">
+
+                        Search weather
+
+                    </button>
+
+                </div>
+
+                <p id="sarmila-input-hint"
+                   class="sarmila-input-hint">
+
+                    Enter a city name or a city and country.
+
+                </p>
+
+            </form>
+
+        </section>
+
+        <div id="sarmila-status"
+             class="sarmila-status"
+             role="status"
+             aria-live="polite">
+
+            Search for a city to see its weather.
+
+        </div>
+
+        <section id="sarmila-results"
+                 class="sarmila-results"
+                 aria-label="Weather results"
+                 hidden>
+
+            <article id="sarmila-current"
+                     class="sarmila-current">
+            </article>
+
+            <section class="sarmila-forecast-section"
+                     aria-labelledby="sarmila-forecast-title">
+
+                <h2 id="sarmila-forecast-title">
+                    5-day forecast
+                </h2>
+
+                <div id="sarmila-forecast"
+                     class="sarmila-forecast">
+                </div>
+
+            </section>
+
+        </section>
+
+        <noscript>
+            <p>Enable JavaScript to search for weather.</p>
+        </noscript>
+
+    </main>
+
+    <footer class="sarmila-footer">
+
+        <div class="sarmila-container sarmila-footer-content">
+
+            <span>Built by Sarmila Maity</span>
+
+            <span>
+                Weather data from
+
+                <a href="https://open-meteo.com/"
+                   target="_blank"
+                   rel="noopener noreferrer">
+                    Open-Meteo
+                </a>
+
+                (<a href="https://creativecommons.org/licenses/by/4.0/"
+                    target="_blank"
+                    rel="noopener noreferrer">
+                    CC BY 4.0
+                </a>),
+
+                locations from
+
+                <a href="https://www.geonames.org/"
+                   target="_blank"
+                   rel="noopener noreferrer">
+                    GeoNames
+                </a>.
+
+                Values rounded for display.
+            </span>
+
+        </div>
+
+    </footer>
+
+</body>
+</html>
